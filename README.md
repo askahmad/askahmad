@@ -29,12 +29,32 @@
 
 <br /><br />
 
-<!-- 02 // NEON TECH MATRIX (BENTO ARCHITECTURE) -->
+<!-- 02 // FOUNDER SPOTLIGHT (CONNEXODE + ASK AHMAD AI) -->
+<img src="./assets/section-spotlight.svg" width="100%" alt="Founder Spotlight — Ventures & Signature AI" />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://connexode.vercel.app/" target="_blank">
+        <img src="./assets/card-connexode.svg" width="100%" alt="Connexode — Digital Product Studio Founded by Muhammad Ahmad" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://ahmadkhan.is-a.dev/ask-ahmad" target="_blank">
+        <img src="./assets/card-askahmad-ai.svg" width="100%" alt="Ask Ahmad AI — Interactive AI Twin on Portfolio" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<!-- 03 // NEON TECH MATRIX (BENTO ARCHITECTURE) -->
 <img src="./assets/tech-constellation.svg" width="100%" alt="Neon Tech Matrix — React, Next.js, TypeScript, AI/LLMs, Supabase, Neon, Vercel" />
 
 <br /><br />
 
-<!-- 03 // FLAGSHIP BUILDS & LIVE PRODUCTS -->
+<!-- 04 // FLAGSHIP BUILDS & LIVE PRODUCTS -->
 <img src="./assets/section-projects.svg" width="100%" alt="Flagship Builds & Live Products" />
 
 <table>
@@ -78,7 +98,17 @@
 
 <br />
 
-<!-- 04 // CONTRIBUTION PULSE (AUTO-GENERATED NEON SNAKE VIA GITHUB ACTIONS) -->
+<!-- 05 // LIVE GITHUB TELEMETRY (AUTO-UPDATED EVERY 6H VIA GITHUB ACTIONS) -->
+<img src="./assets/live-telemetry.svg" width="100%" alt="Live GitHub Telemetry & Language DNA Spectrum" />
+
+<br /><br />
+
+<!-- 06 // LIVE SHIP LOG (AUTO-UPDATED RECENT ACTIVITY TERMINAL) -->
+<img src="./assets/live-activity.svg" width="100%" alt="Live Ship Log — Recent GitHub Activity Feed" />
+
+<br /><br />
+
+<!-- 07 // CONTRIBUTION PULSE (AUTO-GENERATED NEON SNAKE VIA GITHUB ACTIONS) -->
 <img src="./assets/section-pulse.svg" width="100%" alt="Contribution Pulse" />
 
 <picture>
@@ -89,7 +119,11 @@
 
 <br /><br />
 
-<!-- 05 // FOOTER CONNECT CTA -->
+<!-- 08 // ENGINEERING PRINCIPLES & FOOTER CONNECT CTA -->
+<img src="./assets/dev-philosophy.svg" width="100%" alt="Engineering Principles — Pixel-Perfect Craft, AI-Native Velocity, Production Scale" />
+
+<br /><br />
+
 <a href="https://ahmadkhan.is-a.dev/" target="_blank">
   <img src="./assets/footer-connect.svg" width="100%" alt="Let's Build Something Unforgettable — Muhammad Ahmad" />
 </a>

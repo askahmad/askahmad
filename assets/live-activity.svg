@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" fill="none">
+  <defs>
+    <linearGradient id="actBg" x1="0" y1="0" x2="1200" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#060A16"/>
+      <stop offset="100%" stop-color="#0B0F23"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+  </style>
+
+  <rect x="2" y="2" width="1196" height="232" rx="18" fill="url(#actBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="40" rx="18" fill="#0E152B"/>
+  <rect x="2" y="24" width="1196" height="18" fill="#0E152B"/>
+  <line x1="2" y1="42" x2="1198" y2="42" stroke="#1E293B" stroke-width="1"/>
+
+  <circle cx="26" cy="22" r="5.5" fill="#F43F5E"/>
+  <circle cx="46" cy="22" r="5.5" fill="#F59E0B"/>
+  <circle cx="66" cy="22" r="5.5" fill="#10B981"/>
+  <text x="92" y="26" class="mono" font-size="12" fill="#94A3B8">askahmad@github:~$ tail -n 5 ship-log.stream</text>
+  <text x="1172" y="26" class="mono" font-size="11" fill="#34D399" text-anchor="end">● LIVE FEED</text>
+
+  <g>
+    <rect x="28" y="64" width="54" height="20" rx="5" fill="#082F49" stroke="#00F5FF" stroke-opacity="0.6"/>
+    <text x="55" y="78" class="mono" font-size="10.5" font-weight="700" fill="#00F5FF" text-anchor="middle">SHIP</text>
+    <text x="96" y="78" class="mono" font-size="13" font-weight="700" fill="#00F5FF">askahmad</text>
+    <text x="320" y="78" class="sans" font-size="13" fill="#CBD5E1">Launched custom Neon Modern GitHub profile HUD</text>
+    <text x="1170" y="78" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-26</text>
+  </g>
+  <g>
+    <rect x="28" y="96" width="54" height="20" rx="5" fill="#2E1065" stroke="#C084FC" stroke-opacity="0.6"/>
+    <text x="55" y="110" class="mono" font-size="10.5" font-weight="700" fill="#C084FC" text-anchor="middle">PUSH</text>
+    <text x="96" y="110" class="mono" font-size="13" font-weight="700" fill="#00F5FF">SKILVEX-Studio</text>
+    <text x="320" y="110" class="sans" font-size="13" fill="#CBD5E1">Updated AI agent skills router &amp; playbooks</text>
+    <text x="1170" y="110" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-26</text>
+  </g>
+  <g>
+    <rect x="28" y="128" width="54" height="20" rx="5" fill="#064E3B" stroke="#34D399" stroke-opacity="0.6"/>
+    <text x="55" y="142" class="mono" font-size="10.5" font-weight="700" fill="#34D399" text-anchor="middle">PUSH</text>
+    <text x="96" y="142" class="mono" font-size="13" font-weight="700" fill="#00F5FF">inzaish-collection-</text>
+    <text x="320" y="142" class="sans" font-size="13" fill="#CBD5E1">Refined luxury e-commerce storefront UI</text>
+    <text x="1170" y="142" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-26</text>
+  </g>
+  <g>
+    <rect x="28" y="160" width="54" height="20" rx="5" fill="#451A03" stroke="#FBBF24" stroke-opacity="0.6"/>
+    <text x="55" y="174" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24" text-anchor="middle">PUSH</text>
+    <text x="96" y="174" class="mono" font-size="13" font-weight="700" fill="#00F5FF">Habit-Tracker</text>
+    <text x="320" y="174" class="sans" font-size="13" fill="#CBD5E1">Enhanced RPG habit streaks &amp; focus timer</text>
+    <text x="1170" y="174" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-26</text>
+  </g>
+  <g>
+    <rect x="28" y="192" width="54" height="20" rx="5" fill="#4C0519" stroke="#FB7185" stroke-opacity="0.6"/>
+    <text x="55" y="206" class="mono" font-size="10.5" font-weight="700" fill="#FB7185" text-anchor="middle">PUSH</text>
+    <text x="96" y="206" class="mono" font-size="13" font-weight="700" fill="#00F5FF">Learnozi_app</text>
+    <text x="320" y="206" class="sans" font-size="13" fill="#CBD5E1">Improved AI flashcards &amp; study planner flow</text>
+    <text x="1170" y="206" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-26</text>
+  </g>
+</svg>

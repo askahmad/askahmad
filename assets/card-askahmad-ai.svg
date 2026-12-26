@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="205" viewBox="0 0 590 205" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="590" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#120724"/>
+      <stop offset="55%" stop-color="#1A0B33"/>
+      <stop offset="100%" stop-color="#1E0824"/>
+    </linearGradient>
+    <radialGradient id="aura" cx="88%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="590" y2="205" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+    .live { animation: pulse 1.9s ease-in-out infinite; }
+  </style>
+  <rect x="1.5" y="1.5" width="587" height="202" rx="20" fill="url(#bg)" stroke="url(#border)" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="587" height="202" rx="20" fill="url(#aura)"/>
+
+  <rect x="26" y="24" width="188" height="26" rx="13" fill="#3B0764" stroke="#C084FC" stroke-opacity="0.75"/>
+  <circle class="live" cx="42" cy="37" r="4" fill="#E879F9"/>
+  <text x="54" y="41" class="mono" font-size="11" font-weight="700" fill="#F5D0FE" letter-spacing="0.8">INTERACTIVE AI TWIN</text>
+
+  <rect x="424" y="24" width="140" height="28" rx="9" fill="#A855F7" fill-opacity="0.22" stroke="#D8B4FE" stroke-opacity="0.8"/>
+  <text x="440" y="42" class="mono" font-size="11" font-weight="700" fill="#FAF5FF">CHAT WITH AI ✦</text>
+
+  <text x="26" y="92" class="sans" font-size="30" font-weight="800" fill="#FFFFFF" letter-spacing="-0.5">ASK AHMAD AI</text>
+  <text x="26" y="120" class="sans" font-size="14" fill="#CBD5E1">My interactive AI assistant built right into my portfolio — ask</text>
+  <text x="26" y="141" class="sans" font-size="14" fill="#CBD5E1">about my tech stack, availability, projects, or hiring details.</text>
+
+  <g class="mono" font-size="11" font-weight="600" transform="translate(26, 160)">
+    <rect x="0" y="0" width="102" height="25" rx="7" fill="#2E1065" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="14" y="16.5" fill="#E9D5FF">LLM Powered</text>
+    <rect x="110" y="0" width="124" height="25" rx="7" fill="#2E1065" stroke="#A855F7" stroke-opacity="0.5"/>
+    <text x="122" y="16.5" fill="#E9D5FF">24/7 Portfolio</text>
+    <rect x="242" y="0" width="122" height="25" rx="7" fill="#2E1065" stroke="#EC4899" stroke-opacity="0.45"/>
+    <text x="254" y="16.5" fill="#FBCFE8">Instant Q&amp;A</text>
+  </g>
+</svg>
