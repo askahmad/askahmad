@@ -18,7 +18,7 @@
   <rect x="2" y="2" width="1196" height="256" rx="20" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
 
   <text x="30" y="38" class="mono" font-size="13" font-weight="700" fill="#00F5FF" letter-spacing="1.8">05 // LIVE GITHUB TELEMETRY</text>
-  <text x="1170" y="38" class="mono" font-size="11" fill="#64748B" text-anchor="end">AUTO-SYNCED: 2026-12-27 12:11 UTC</text>
+  <text x="1170" y="38" class="mono" font-size="11" fill="#64748B" text-anchor="end">AUTO-SYNCED: 2026-12-27 21:36 UTC</text>
   <rect x="30" y="48" width="1140" height="1.5" fill="url(#line)" opacity="0.55"/>
 
   <!-- Left 2x2 Live KPI Grid -->
