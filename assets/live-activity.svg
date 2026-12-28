@@ -31,14 +31,14 @@
   <g>
     <rect x="28" y="96" width="54" height="20" rx="5" fill="#082F49" stroke="#00F5FF" stroke-opacity="0.6"/>
     <text x="55" y="110" class="mono" font-size="10.5" font-weight="700" fill="#00F5FF" text-anchor="middle">PUSH</text>
-    <text x="96" y="110" class="mono" font-size="13" font-weight="700" fill="#00F5FF">SKILVEX-Studio</text>
+    <text x="96" y="110" class="mono" font-size="13" font-weight="700" fill="#00F5FF">nexdown</text>
     <text x="320" y="110" class="sans" font-size="13" fill="#CBD5E1">Pushed updates</text>
     <text x="1170" y="110" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-27</text>
   </g>
   <g>
     <rect x="28" y="128" width="54" height="20" rx="5" fill="#082F49" stroke="#00F5FF" stroke-opacity="0.6"/>
     <text x="55" y="142" class="mono" font-size="10.5" font-weight="700" fill="#00F5FF" text-anchor="middle">PUSH</text>
-    <text x="96" y="142" class="mono" font-size="13" font-weight="700" fill="#00F5FF">nexdown</text>
+    <text x="96" y="142" class="mono" font-size="13" font-weight="700" fill="#00F5FF">SKILVEX-Studio</text>
     <text x="320" y="142" class="sans" font-size="13" fill="#CBD5E1">Pushed updates</text>
     <text x="1170" y="142" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-27</text>
   </g>
@@ -52,8 +52,8 @@
   <g>
     <rect x="28" y="192" width="54" height="20" rx="5" fill="#082F49" stroke="#00F5FF" stroke-opacity="0.6"/>
     <text x="55" y="206" class="mono" font-size="10.5" font-weight="700" fill="#00F5FF" text-anchor="middle">PUSH</text>
-    <text x="96" y="206" class="mono" font-size="13" font-weight="700" fill="#00F5FF">askahmad</text>
+    <text x="96" y="206" class="mono" font-size="13" font-weight="700" fill="#00F5FF">nexdown</text>
     <text x="320" y="206" class="sans" font-size="13" fill="#CBD5E1">Pushed updates</text>
-    <text x="1170" y="206" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-26</text>
+    <text x="1170" y="206" class="mono" font-size="11.5" fill="#64748B" text-anchor="end">2026-12-27</text>
   </g>
 </svg>
